@@ -1,0 +1,1 @@
+{"last_updated": null, "model": "Pareto Alpha Growth", "target_positions": 13, "allocation": {"tier_1_pct": 60, "tier_2_pct": 25, "tier_3_pct": 15, "cash_pct": 5}, "sector_limits": {"max_single_sector_pct": 30, "max_single_position_pct": 12}, "targets": []}

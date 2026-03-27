@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Node (if any tooling added later)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Don't ignore any JSON files — they're our data
+# Don't ignore dashboard HTML — it's our output
